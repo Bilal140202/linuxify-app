@@ -80,3 +80,11 @@ no analytics, no server.
 Site code: MIT (see `LICENSE`). Written content & design © Ansari Mohammad Bilal.
 The Linuxify app itself: GPL-3.0-or-later, from its own repository.
 Component attribution: see the site's [licenses page](https://bilal140202.github.io/linuxify-app/license/).
+
+---
+
+## Project status
+
+**Completed project** — verified in the portfolio audit of **7 November 2026** (README, codebase and project state reviewed).
+
+_Last verified: 7 November 2026_
